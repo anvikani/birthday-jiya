@@ -1,0 +1,88 @@
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.scene{
+display:none;
+min-height:100vh;
+padding-top:22vh;
+}
+
+.scene.active{
+display:block;
+}
+
+button{
+padding:14px 28px;
+border:none;
+border-radius:30px;
+background:#ff5c8d;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff2f6d;
+}
+
+#typing{
+font-size:24px;
+color:#ffb6d9;
+text-shadow:0 0 15px pink;
+width:80%;
+margin:auto;
+animation:fade 2s;
+}
+
+.bigpic{
+width:220px;
+border-radius:50%;
+box-shadow:0 0 25px pink;
+animation:fade 2s;
+}
+
+.gallery img{
+width:120px;
+border-radius:10px;
+margin:6px;
+animation:fade 2s;
+}
+
+#cake{
+width:220px;
+animation:fade 2s;
+}
+
+#finalText{
+margin-top:20px;
+color:#ff69b4;
+text-shadow:0 0 15px pink;
+white-space:pre-line;
+}
+
+/* Animations */
+@keyframes fade{
+from{opacity:0;transform:scale(0.8);}
+to{opacity:1;transform:scale(1);}
+}
+
+/* Floating hearts */
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Jiya 🤍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="scene active" id="s1">
+<h1>Something Special For You 🎁</h1>
+<button onclick="nextScene()">Tap for Surprise</button>
+</section>
+
+<section class="scene" id="s2">
+<h1>Turn On The Lights ✨</h1>
+<button onclick="lightsOn()">💡 Lights On</button>
+</section>
+
+<section class="scene" id="s3">
+<p id="typing"></p>
+<button onclick="nextScene()">Continue 🤍</button>
+</section>
+
+<section class="scene" id="s4">
+<img src="herpic.jpeg" class="bigpic">
+<h2>Just You 🤍</h2>
+<div class="gallery">
+<img src="pic1.jpeg">
+<img src="pic2.jpeg">
+<img src="pic3.jpeg">
+</div>
+<button onclick="nextScene()">Final Surprise 🎉</button>
+</section>
+
+<section class="scene" id="s5">
+<img src="cake.jpg" id="cake">
+<button onclick="cutCake()">🎂 Cut Cake</button>
+<h2 id="finalText"></h2>
+</section>
+
+<audio id="song" src="music.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
